@@ -1,0 +1,104 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Padaria Encanto dos Doces | Salto</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Passion+One:wght@400;700;900&family=Hind+Madurai:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="kit.css">
+<style>
+:root{--verde:#12392c;--verde2:#1d5a45;--choc:#3b1d14;--vermelho:#c9372c;--creme:#f9f0e0;--creme2:#efe0c6;--m:56px}
+*{box-sizing:border-box;margin:0}
+html,body{overflow-x:clip}
+img{display:block;max-width:100%;height:auto}
+body{font-family:'Hind Madurai',sans-serif;background:var(--creme);color:var(--choc);font-size:17px;line-height:1.55;padding-bottom:0}
+h1,h2,h3{font-family:'Passion One',sans-serif;font-weight:900;line-height:.95;text-transform:uppercase;letter-spacing:.01em}
+section,header,footer{padding:var(--m) 22px}
+.in{max-width:1120px;margin:0 auto}
+a[data-btn],button[data-btn]{display:inline-block;background:var(--vermelho);color:#fff;font-weight:600;text-decoration:none;padding:13px 22px;border-radius:4px;box-shadow:4px 4px 0 var(--choc)}
+.escuro{background:var(--verde);color:var(--creme)}
+.lab{font-weight:600;letter-spacing:.14em;text-transform:uppercase;font-size:13px;color:var(--vermelho);margin-bottom:10px}
+.escuro .lab{color:#f4c15d}
+h2{font-size:clamp(40px,9vw,68px);margin-bottom:22px}
+/* topo */
+.topo{padding:0;background:var(--verde);color:var(--creme)}
+.topo .foto img{width:100%;aspect-ratio:4/4.2;object-fit:cover}
+.topo .tx{padding:32px 22px 44px}
+.topo h1{font-size:clamp(54px,14vw,110px);margin:8px 0 16px}
+.topo h1 em{font-style:normal;color:#f4c15d}
+.topo p{max-width:30em;margin-bottom:22px}
+.toldo{height:22px;background:repeating-linear-gradient(90deg,var(--creme) 0 28px,var(--verde2) 28px 56px)}
+.faixa{background:#f4c15d;color:var(--choc);padding:18px 22px;text-align:center;font-family:'Passion One';font-size:26px;text-transform:uppercase}
+.faixa small{font-family:'Hind Madurai';font-size:15px;text-transform:none;display:block}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.card{background:#fff;border:3px solid var(--choc);box-shadow:6px 6px 0 var(--choc);padding:10px 10px 18px;min-width:0;position:relative}
+.card .pic{aspect-ratio:1/1;overflow:hidden}.card .pic img{width:100%;height:100%;object-fit:cover}
+.card h3{font-size:25px;margin:12px 4px 6px}.card p{font-size:15px;margin:0 4px 12px;line-height:1.4}
+.card a{margin-left:4px;font-size:15px;padding:10px 14px}
+.card .n{position:absolute;top:0;left:0;background:var(--vermelho);color:#fff;font-family:'Passion One';font-size:22px;padding:2px 10px}
+.card:last-child:nth-child(odd){grid-column:1/-1}.card:last-child:nth-child(odd) .pic{aspect-ratio:16/9}
+.casa .pic{margin-bottom:16px;overflow:hidden;border:3px solid var(--creme)}.casa .pic img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.casa p{margin-bottom:14px}
+.frase{background:var(--vermelho);color:#fff;text-align:center}
+.frase p{font-family:'Passion One';font-size:clamp(32px,8vw,60px);line-height:1;text-transform:uppercase;max-width:15em;margin:0 auto}
+.gal{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.g{overflow:hidden;aspect-ratio:1/1}.g img{width:100%;height:100%;object-fit:cover}.g1,.g4{grid-row:span 1}
+.dep{display:grid;gap:18px}
+.dep blockquote{background:var(--creme);color:var(--choc);padding:24px;border-left:8px solid var(--vermelho)}
+.dep cite{display:block;margin-top:12px;font-style:normal;font-weight:600;font-size:15px}
+.est{color:#b8731a;letter-spacing:3px}
+form{background:#fff;border:3px solid var(--choc);box-shadow:6px 6px 0 var(--choc);padding:22px}
+fieldset{border:0;padding:0;display:grid;gap:10px;margin-bottom:16px}legend{font-family:'Passion One';font-size:28px;text-transform:uppercase;margin-bottom:10px}
+fieldset label{display:block;border:2px solid var(--choc);padding:12px 14px;border-radius:4px;cursor:pointer}
+label:has(input[type=checkbox]:checked){background:var(--verde);color:var(--creme);border-color:var(--verde)}
+label:has(:focus-visible){outline:3px solid var(--vermelho);outline-offset:2px}
+form>label{display:block;font-weight:600;margin-bottom:6px}
+form input[type=text]{width:100%;padding:12px;border:2px solid var(--choc);border-radius:4px;font:inherit;margin-bottom:14px}
+[data-msg]{background:var(--creme2);padding:12px 14px;border-radius:4px;margin-bottom:16px;font-size:15px}
+details{border-bottom:2px solid var(--choc);padding:16px 0}summary{font-weight:600;font-size:18px;cursor:pointer}details p{margin-top:10px}
+.hor{width:100%;max-width:460px;border-collapse:collapse;margin:14px 0 22px}.hor td{padding:9px 0;border-bottom:1px solid rgba(249,240,224,.3)}.hor td:last-child{text-align:right}
+footer{background:var(--choc);color:var(--creme);text-align:center;padding-bottom:110px;font-size:14px}
+.fixo{position:fixed;left:14px;right:14px;bottom:14px;z-index:20;text-align:center;transform:translateY(170%);transition:transform .3s}
+.fixo.on{transform:none}.fixo a{display:block}
+@media(min-width:860px){
+ :root{--m:96px}
+ .topo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);min-height:min(760px,100vh)}
+ .topo .tx{order:1;align-self:center;padding:60px 5vw}.topo .foto{order:2}.topo .foto img{height:100%;aspect-ratio:auto}
+ .grid{grid-template-columns:repeat(6,minmax(0,1fr))}.card{grid-column:span 2}.card:nth-child(4),.card:nth-child(5){grid-column:span 3}
+ .card:last-child:nth-child(odd) .pic{aspect-ratio:1/1}.card:nth-child(4) .pic,.card:nth-child(5) .pic{aspect-ratio:4/3}
+ .casa .in{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}.casa .pic{margin:0}
+ .gal{grid-template-columns:repeat(3,minmax(0,1fr))}.dep{grid-template-columns:1fr 1fr}
+ .fixo{display:none}
+}
+</style></head><body>
+<header class="topo" style="padding:0">
+ <div class="foto" data-abre="0"><img src="img/hero.jpg" alt="Canudos recheados com açúcar de confeiteiro" fetchpriority="high"></div>
+ <div class="tx"><div class="lab" data-abre="1" style="color:#f4c15d">Padaria em Salto - SP</div>
+ <h1 data-abre="2">Padaria <em>Encanto</em> dos Doces</h1>
+ <p data-abre="3">Canudos, doces e pães na R. Natalia Vila, 77. Escolha o que quer e peça pelo WhatsApp.</p>
+ <div data-abre="4"><a data-btn href="https://wa.me/5511943529830?text=Oi%2C%20Padaria%20Encanto%20dos%20Doces%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Pedir no WhatsApp</a></div></div>
+</header>
+<div class="toldo"></div>
+<div class="faixa">Nota 4,6 no Google<small>520 avaliações de clientes</small></div>
+<section><div class="in"><div class="lab">O que sai do balcão</div><h2>Doces para escolher</h2><div class="grid"><article class="card" data-entra="foto"><div class="pic"><img src="img/v1.jpg" alt="Canudos recheados" loading="lazy"></div><span class="n">01</span><h3>Canudos recheados</h3><p>Canudos crocantes com recheio cremoso e açúcar de confeiteiro por cima.</p><a data-btn href="https://wa.me/5511943529830?text=Oi%2C%20Padaria%20Encanto%20dos%20Doces%21%20Vim%20pelo%20site%20e%20quero%20pedir%3A%20Canudos%20recheados.%20Qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir este</a></article><article class="card" data-entra="foto"><div class="pic"><img src="img/v2.jpg" alt="Canudos de pertinho" loading="lazy"></div><span class="n">02</span><h3>Canudos de pertinho</h3><p>O recheio escuro aparecendo na ponta de cada canudo.</p><a data-btn href="https://wa.me/5511943529830?text=Oi%2C%20Padaria%20Encanto%20dos%20Doces%21%20Vim%20pelo%20site%20e%20quero%20pedir%3A%20Canudos%20de%20pertinho.%20Qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir este</a></article><article class="card" data-entra="foto"><div class="pic"><img src="img/v3.jpg" alt="Bolinhas de chocolate" loading="lazy"></div><span class="n">03</span><h3>Bolinhas de chocolate</h3><p>Bolinhas cobertas de chocolate com confeitos branquinhos.</p><a data-btn href="https://wa.me/5511943529830?text=Oi%2C%20Padaria%20Encanto%20dos%20Doces%21%20Vim%20pelo%20site%20e%20quero%20pedir%3A%20Bolinhas%20de%20chocolate.%20Qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir este</a></article><article class="card" data-entra="foto"><div class="pic"><img src="img/v4.jpg" alt="Cobertas de confeito" loading="lazy"></div><span class="n">04</span><h3>Cobertas de confeito</h3><p>Uma bandeja cheia, cada uma com a sua cobertura.</p><a data-btn href="https://wa.me/5511943529830?text=Oi%2C%20Padaria%20Encanto%20dos%20Doces%21%20Vim%20pelo%20site%20e%20quero%20pedir%3A%20Cobertas%20de%20confeito.%20Qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir este</a></article><article class="card" data-entra="foto"><div class="pic"><img src="img/v5.jpg" alt="Canudos empilhados" loading="lazy"></div><span class="n">05</span><h3>Canudos empilhados</h3><p>Empilhados no balcão, prontos para escolher.</p><a data-btn href="https://wa.me/5511943529830?text=Oi%2C%20Padaria%20Encanto%20dos%20Doces%21%20Vim%20pelo%20site%20e%20quero%20pedir%3A%20Canudos%20empilhados.%20Qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir este</a></article></div></div></section>
+<section class="escuro casa"><div class="in"><div class="pic" data-entra="foto"><img src="img/loja1.jpg" alt="Fachada da Padaria Encanto dos Doces" loading="lazy"></div><div><div class="lab">A casa</div><h2>Fachada verde, número 77</h2><p>A fachada verde fica na Rua Natalia Vila, no Jardim Saltense. É só procurar o letreiro Encanto dos Doces.</p><p>Por dentro, balcão comprido, banquetas para sentar e geladeiras de bebida na parede do fundo.</p></div></div></section>
+<section class="frase"><p data-palavras>Encanto no nome, doce no balcão.</p></section>
+<section class="escuro casa" style="background:var(--creme2);color:var(--choc)"><div class="in"><div class="pic" data-entra="foto"><img src="img/loja2.jpg" alt="Balcão e mesas por dentro" loading="lazy"></div><div><div class="lab" style="color:var(--vermelho)">Por dentro</div><h2>Balcão e mesas</h2><p>Dá para sentar, olhar a vitrine e escolher com calma.</p></div></div></section>
+<section><div class="in"><div class="lab">Olhe de perto</div><h2>Detalhes da casa</h2><div class="gal"><div class="g g1"><img src="img/g1.jpg" alt="" loading="lazy"></div><div class="g g2"><img src="img/g2.jpg" alt="" loading="lazy"></div><div class="g g3"><img src="img/g3.jpg" alt="" loading="lazy"></div><div class="g g4"><img src="img/g4.jpg" alt="" loading="lazy"></div><div class="g g5"><img src="img/g5.jpg" alt="" loading="lazy"></div><div class="g g6"><img src="img/g6.jpg" alt="" loading="lazy"></div></div></div></section>
+<section class="escuro"><div class="in"><div class="lab">Clientes</div><h2>Quem deu 5 estrelas</h2><div class="dep">
+<blockquote data-entra="sobe"><div class="est">★★★★★</div>Atendimento sempre muito educado, Excepcional qualidade dos produtos e ambiente agradável. Minha escolha sempre!<cite>Luiz M. - no Google</cite></blockquote>
+<blockquote data-entra="sobe"><div class="est">★★★★★</div>Loja excelente, sou do IFSP e durante uma viagem escolar fizemos parada para comer, loja excelente, comida de qualidade e ótimo atendimento.<cite>Gustavo S. - no Google</cite></blockquote></div></div></section>
+<section><div class="in"><div class="lab">Peça agora</div><h2>Monte o seu pedido</h2>
+<form data-pedido="5511943529830" data-oi="Oi, Padaria Encanto dos Doces! Vim pelo site e quero" data-verbo="pedir" data-vazio="fazer um pedido" data-fim="Qual o valor?">
+<fieldset><legend>O que vai hoje?</legend><label><input type="checkbox" value="canudos recheados" checked> Canudos recheados</label><label><input type="checkbox" value="bolinhas de chocolate"> Bolinhas de chocolate</label><label><input type="checkbox" value="doces para escolher no balcão"> Doces do balcão</label></fieldset>
+<label for="det">Algum detalhe? (opcional)</label><input id="det" type="text" maxlength="160" placeholder="Para quando, para quantas pessoas">
+<p data-msg aria-live="polite">Oi, Padaria Encanto dos Doces! Vim pelo site e quero fazer um pedido.</p>
+<a data-btn data-envia href="https://wa.me/5511943529830" target="_blank" rel="noopener">Enviar no WhatsApp</a></form></div></section>
+<section class="escuro"><div class="in"><div class="lab">Dúvidas</div><h2>Perguntas rápidas</h2>
+<details><summary>Como faço o pedido?</summary><p>Monte o pedido acima e envie no WhatsApp. A gente responde por lá.</p></details>
+<details><summary>Quanto custa?</summary><p>Os valores a gente passa na conversa do WhatsApp.</p></details>
+<details><summary>Tem entrega?</summary><p>Pergunte no WhatsApp.</p></details>
+<details><summary>Qual o horário?</summary><p>De segunda a sábado das 6h às 19h e domingo das 6h ao meio-dia.</p></details>
+<details><summary>Dá para ir até aí?</summary><p>Sim: R. Natalia Vila, 77, Jardim Saltense, Salto - SP.</p></details></div></section>
+<section><div class="in"><div class="lab">Horário e endereço</div><h2>Venha nos visitar</h2>
+<table class="hor" style="color:var(--choc)"><tr><td>Segunda a sábado</td><td>6h às 19h</td></tr><tr><td>Domingo</td><td>6h às 12h</td></tr></table>
+<p>R. Natalia Vila, 77 - Jardim Saltense<br>Salto - SP, 13327-222</p><p style="margin-top:18px"><a data-btn href="https://maps.google.com/?cid=12898130322012235090" target="_blank" rel="noopener">Ver no mapa</a></p></div></section>
+<footer>Padaria Encanto dos Doces - Salto, SP</footer>
+<div class="fixo" id="fx"><a data-btn href="https://wa.me/5511943529830?text=Oi%2C%20Padaria%20Encanto%20dos%20Doces%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Pedir no WhatsApp</a></div>
+<script>addEventListener('scroll',()=>document.getElementById('fx').classList.toggle('on',scrollY>700),{passive:true})</script>
+<script src="kit.js" defer></script></body></html>
